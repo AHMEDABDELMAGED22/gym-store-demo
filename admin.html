@@ -9,12 +9,12 @@ select{background:#0b0c0e;color:var(--tx);border:1px solid var(--line);border-ra
 <main class="wrap" style="padding-top:20px"><h2>لوحة المالك</h2><p class="sub">تابع الطلبات والمبيعات من الموبايل أو اللاب. الطلبات اللي تعملها من المتجر بتظهر هنا فورًا.</p>
 <div class="kp"><div class="k"><span>مبيعات النهارده</span><b id="k1">0</b></div><div class="k"><span>طلبات جديدة</span><b id="k2">0</b></div><div class="k"><span>كل الطلبات</span><b id="k3">0</b></div><div class="k"><span>متوسط الطلب</span><b id="k4">0</b></div></div>
 <div class="k"><span>مبيعات آخر ٧ أيام (ج.م)</span><div class="bars" id="bars"></div><div class="lbl" id="lbl"></div></div>
-<h2 style="margin-top:24px;font-size:22px">الأكثر مبيعًا</h2><div class="k" style="margin-bottom:20px"><div class="top"><span>ليجنز سيملس عالي الخصر</span><b>٣٨ قطعة</b></div><div class="top"><span>هودي أوفر سايز</span><b>٢٧ قطعة</b></div><div class="top" style="border:0"><span>تيشيرت Dry-Fit أساسي</span><b>٢٢ قطعة</b></div></div>
+<h2 style="margin-top:24px;font-size:22px">الأكثر مبيعًا</h2><div class="k" style="margin-bottom:20px"><div class="top"><span>تيشيرت نص كم أبيض</span><b>٣٨ قطعة</b></div><div class="top"><span>كت قطن أبيض</span><b>٢٧ قطعة</b></div><div class="top" style="border:0"><span>بنطلون كتان بيج</span><b>٢٢ قطعة</b></div></div>
 <h2 style="font-size:22px">الطلبات</h2><div id="orders"></div></main>
 <script>
 const days=["س","ح","ن","ث","ر","خ","ج"],v=[8200,6400,9100,7300,11800,10200,13400];
 bars.innerHTML=v.map(x=>`<i style="height:${x/134}%"></i>`).join("");lbl.innerHTML=days.map(d=>`<span>${d}</span>`).join("");
-const seed=[{id:1040,n:"محمد علي",c:"القاهرة",t:1480,pay:"card",st:"ship",at:Date.now()-36e5*5,items:["هودي أوفر سايز L ×1","شورت تمرين ٧ إنش M ×1"]},{id:1039,n:"سارة أحمد",c:"الإسكندرية",t:780,pay:"cod",st:"done",at:Date.now()-36e5*20,items:["ليجنز سيملس عالي الخصر S ×1"]}];
+const seed=[{id:1040,n:"محمد علي",c:"القاهرة",t:1480,pay:"card",st:"ship",at:Date.now()-36e5*5,items:["تيشيرت نص كم أبيض L ×1","بنطلون كتان بيج M ×1"]},{id:1039,n:"أحمد سمير",c:"الإسكندرية",t:780,pay:"cod",st:"done",at:Date.now()-36e5*20,items:["كت قطن أبيض M ×1"]}];
 const PL={card:"كارت",wallet:"محفظة",cod:"كاش عند الاستلام"},SL={new:"جديد",ship:"في الشحن",done:"اتسلم"};
 function draw(){const o=JSON.parse(localStorage.ko||"[]").concat(seed);
 orders.innerHTML=o.map(x=>`<div class="o"><div class="r"><b>#${x.id} · ${x.n}</b><span class="st ${x.st}">${SL[x.st]}</span></div><small>${x.c} · ${PL[x.pay]} · ${new Date(x.at).toLocaleTimeString("ar-EG",{hour:"2-digit",minute:"2-digit"})}</small><p style="margin:6px 0">${x.items.join("، ")}</p><div class="r"><b>${x.t.toLocaleString("ar-EG")} ج.م</b><select data-i="${x.id}">${Object.entries(SL).map(([k,l])=>`<option value="${k}" ${k===x.st?"selected":""}>${l}</option>`).join("")}</select></div></div>`).join("");
