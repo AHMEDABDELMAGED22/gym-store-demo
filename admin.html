@@ -1,11 +1,11 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة المالك | KINETIC</title><link rel="stylesheet" href="styles.css">
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة المالك</title><link rel="stylesheet" href="styles.css"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>.kp{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}.k{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}.k span{color:var(--mut);font-size:12px}.k b{display:block;font-size:24px;color:var(--ac)}
 .o{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}.o .r{display:flex;justify-content:space-between;gap:8px}.o small{color:var(--mut)}
 .st{font-size:12px;font-weight:800;padding:3px 10px;border-radius:12px;background:#333}.st.new{background:var(--ac);color:#000}.st.ship{background:#ffb02e;color:#000}.st.done{background:#2f6f4f}
 select{background:#0b0c0e;color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:6px;font:inherit;margin-top:8px}
 .bars{display:flex;align-items:flex-end;gap:8px;height:110px;margin:10px 0 4px}.bars i{flex:1;background:linear-gradient(var(--ac),#5a8a00);border-radius:6px 6px 0 0}.lbl{display:flex;gap:8px;color:var(--mut);font-size:11px}.lbl span{flex:1;text-align:center}
 .top{padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}</style></head>
-<body style="padding-bottom:30px"><header><div class="wrap bar"><a class="logo" href="index.html">KINE<b>T</b>IC</a><a class="btn" style="padding:8px 18px;font-size:14px" href="index.html">← المتجر</a></div></header>
+<body style="padding-bottom:30px"><header><div class="wrap bar"><a class="logo" href="./">لوحة <b>المالك</b></a><a class="btn" style="padding:8px 18px;font-size:14px" href="./">← الأشكال</a></div></header>
 <main class="wrap" style="padding-top:20px"><h2>لوحة المالك</h2><p class="sub">تابع الطلبات والمبيعات من الموبايل أو اللاب. الطلبات اللي تعملها من المتجر بتظهر هنا فورًا.</p>
 <div class="kp"><div class="k"><span>مبيعات النهارده</span><b id="k1">0</b></div><div class="k"><span>طلبات جديدة</span><b id="k2">0</b></div><div class="k"><span>كل الطلبات</span><b id="k3">0</b></div><div class="k"><span>متوسط الطلب</span><b id="k4">0</b></div></div>
 <div class="k"><span>مبيعات آخر ٧ أيام (ج.م)</span><div class="bars" id="bars"></div><div class="lbl" id="lbl"></div></div>
@@ -21,4 +21,4 @@ orders.innerHTML=o.map(x=>`<div class="o"><div class="r"><b>#${x.id} · ${x.n}</
 const today=o.filter(x=>Date.now()-x.at<864e5);k1.textContent=(today.reduce((a,b)=>a+b.t,0)).toLocaleString("ar-EG");k2.textContent=o.filter(x=>x.st==="new").length;k3.textContent=o.length;k4.textContent=Math.round(o.reduce((a,b)=>a+b.t,0)/o.length).toLocaleString("ar-EG")}
 document.addEventListener("change",e=>{if(e.target.dataset.i){const id=+e.target.dataset.i,l=JSON.parse(localStorage.ko||"[]"),x=l.find(y=>y.id===id);if(x){x.st=e.target.value;localStorage.ko=JSON.stringify(l)}else{const s=seed.find(y=>y.id===id);s.st=e.target.value}draw()}});
 draw();
-</script></body></html>
+</script><script src="shared/switcher.js"></script></body></html>

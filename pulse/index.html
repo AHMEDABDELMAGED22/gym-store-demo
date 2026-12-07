@@ -1,0 +1,24 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff4e8">
+<title>نبض | PULSE</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap bar"><a class="logo" href="./">نبض<small>PULSE</small></a><button class="cartBtn" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="cnt"></span></button></div></header>
+<section class="wrap hero"><div class="hl"><span class="pill">🔥 جديد: كولكشن الألوان</span><h1>تمرّن<br>بلون <em>حماسك</em></h1><p>هدوم جيم ملوّنة ومريحة بتخليكي تحبي التمرين من أول يوم.</p><a href="#shop" class="btn inl">تسوقي دلوقتي</a></div><div class="hr"><img src="../img/h18991007.jpg" alt=""><div class="fl f1">⭐ ٤٫٩ تقييم</div><div class="fl f2">توصيل ٢٤ ساعة</div></div></section>
+<section class="wrap cats"><a data-f="sets" href="#shop"><span style="background:#ffd9e2">🩷</span>أطقم</a><a data-f="leg" href="#shop"><span style="background:#e0d9ff">💜</span>ليجنز</a><a data-f="tops" href="#shop"><span style="background:#d6f5e3">💚</span>توبات</a><a data-f="all" href="#shop"><span style="background:#ffe9b8">✨</span>الكل</a></section>
+<section class="wrap" id="shop"><h2>الأكثر طلبًا 🔥</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></section>
+<section class="wrap"><div class="banner"><div><h2>أول طلب؟</h2><p>خصم ١٠٪ بكود <b>NABD10</b></p></div><a href="#shop" class="btn inl">استخدميه</a></div></section>
+<section class="wrap perks"><div>🚚<b>شحن مجاني</b><span>فوق ٢٥٠٠ ج.م</span></div><div>↩️<b>استرجاع</b><span>١٤ يوم</span></div><div>💳<b>دفع مرن</b><span>كارت أو محفظة أو كاش</span></div></section>
+<footer><div class="wrap"><div class="logo">نبض<small>PULSE</small></div><p>ديمو لشكل المتجر. الاسم والمنتجات تجريبية والصور من Pexels.</p></div></footer>
+<script>window.STORE={key:"pulse",desc:"خامة مرنة ناعمة بتتحرك معاكي، وألوان مبهجة.",note:"شحن مجاني فوق ٢٥٠٠ ج.م · استرجاع ١٤ يوم",
+cats:[["all","الكل"],["sets","أطقم"],["leg","ليجنز"],["tops","توبات"]],
+products:[
+{id:1,c:"leg",cn:"ليجنز",n:"ليجنز أسود عالي الخصر",p:790,img:"p8436143.jpg",bg:"#ffd9e2"},
+{id:2,c:"sets",cn:"طقم",n:"طقم سبورت أسود",p:980,img:"p3768603.jpg",bg:"#e0d9ff"},
+{id:3,c:"sets",cn:"طقم",n:"بدلة يوجا سوداء",p:890,img:"p7597247.jpg",bg:"#d6f5e3"},
+{id:4,c:"sets",cn:"طقم",n:"طقم توب وليجنز مطبوع",p:1150,o:1350,img:"p6516245.jpg",bg:"#ffe9b8"},
+{id:5,c:"leg",cn:"ليجنز",n:"ليجنز ستريت أسود",p:850,img:"p206341.jpg",bg:"#ffd9e2"},
+{id:6,c:"sets",cn:"طقم",n:"طقم برتقالي",p:1250,img:"p5755482.jpg",bg:"#ffe3d1"},
+{id:7,c:"tops",cn:"توب",n:"توب سبورت رمادي",p:520,img:"p3931229.jpg",bg:"#e0d9ff"},
+{id:8,c:"sets",cn:"طقم",n:"تراكسوت بينك",p:1400,img:"p19279869.jpg",bg:"#ffd9e2"}],
+card:p=>`<article class="card" data-o="${p.id}" style="--c:${p.bg}"><div class="im"><img loading="lazy" src="../img/${p.img}" alt="${p.n}">${p.o?'<i>خصم</i>':''}<button class="plus" aria-label="اختار">+</button></div><div class="cb"><h3>${p.n}</h3><div class="pr">${p.p.toLocaleString("ar-EG")} ج.م${p.o?` <s>${p.o.toLocaleString("ar-EG")}</s>`:""}</div></div></article>`};</script>
+<script src="../shared/store.js"></script><script src="../shared/switcher.js"></script></body></html>
