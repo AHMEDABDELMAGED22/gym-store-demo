@@ -1,0 +1,62 @@
+:root{--bg:#f4f5f7;--tx:#0e1116;--mut:#6b7280;--ac:#0e1116;--acx:#fff;--br:4px;--font:'IBM Plex Sans Arabic',system-ui,sans-serif;--sheet:#fff;--sx:#0e1116;--sl:#e2e5ea}
+body{background:var(--bg)}
+header{position:sticky;top:33px;z-index:50;background:rgba(244,245,247,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--sl)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.logo{display:flex;align-items:baseline;gap:7px;font-weight:700;font-size:21px;letter-spacing:-.3px}
+.logo small{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:3px;color:var(--mut)}
+.cartBtn{position:relative;width:40px;height:40px;border:1px solid var(--sl);border-radius:4px;background:#fff;display:grid;place-items:center}
+.cartBtn svg{width:19px;height:19px;fill:none;stroke:var(--tx);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.cnt{position:absolute;top:-7px;inset-inline-end:-7px;background:var(--tx);color:#fff;font:600 11px 'IBM Plex Mono',monospace;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
+.mn{display:flex;gap:16px;font-size:13px;font-weight:600;color:var(--mut)}
+.mn a:hover{color:var(--tx)}
+.hero{padding:22px 0 6px}
+.hg{display:grid;gap:20px}
+.hp img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;border-radius:6px;border:1px solid var(--sl)}
+.ey{display:inline-block;font:600 11px 'IBM Plex Mono',monospace;letter-spacing:2.4px;color:#2f6bff;text-transform:uppercase;margin-bottom:10px}
+.ht h1{font-size:31px;font-weight:700;line-height:1.22;letter-spacing:-.6px}
+.ht p{color:var(--mut);font-size:15px;margin:12px 0 18px;max-width:46ch}
+.kv{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--sl);border-inline-start:1px solid var(--sl);margin-bottom:20px}
+.kv>div{border-bottom:1px solid var(--sl);border-inline-end:1px solid var(--sl);padding:12px}
+.kv b{display:block;font:600 26px 'IBM Plex Mono',monospace;letter-spacing:-1px;line-height:1}
+.kv i{font-style:normal;font-size:11px;color:var(--mut);display:block;margin-top:5px}
+.sec{padding:32px 0 6px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.sh h2{font-size:20px;font-weight:700;letter-spacing:-.3px}
+.hint{font-size:11px;color:var(--mut);font-family:'IBM Plex Mono',monospace}
+.tw{overflow-x:auto;border:1px solid var(--sl);border-radius:6px;background:#fff;-webkit-overflow-scrolling:touch}
+.cmp{width:100%;min-width:540px;border-collapse:collapse;font-size:13px}
+.cmp th,.cmp td{padding:11px 12px;text-align:start;border-bottom:1px solid var(--sl)}
+.cmp thead th{font-size:11px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;background:#fafbfc}
+.cmp tbody td:first-child{font-weight:600;color:var(--mut);font-size:12px}
+.cmp tbody tr:last-child td{border-bottom:0;font-family:'IBM Plex Mono',monospace}
+.filters{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.filters::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--sl);background:#fff;border-radius:4px;padding:8px 13px;font-size:13px;font-weight:600;color:var(--mut)}
+.chip.on{background:var(--tx);border-color:var(--tx);color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;border:1px solid var(--sl);border-radius:6px;overflow:hidden;cursor:pointer;transition:.2s}
+.card:hover{border-color:#c3c8d0}
+.im img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.cb{padding:10px 11px 12px}
+.cb small{font-size:10px;letter-spacing:.8px;color:var(--mut);text-transform:uppercase}
+.cb h3{font-size:13px;font-weight:600;line-height:1.4;margin:3px 0 6px}
+.cb .sp{font:600 13px 'IBM Plex Mono',monospace;color:var(--tx)}
+.fab{display:grid;gap:0}
+.fab>div{border-top:2px solid var(--tx);padding:12px 0 16px}
+.fab b{font-size:14px}
+.fab p{color:var(--mut);font-size:13px;margin-top:4px}
+footer{border-top:1px solid var(--sl);margin-top:34px;padding:24px 0 40px}
+footer .logo{font-size:18px;margin-bottom:6px}
+footer p{color:var(--mut);font-size:12px;max-width:52ch}
+@media(min-width:800px){
+.hg{grid-template-columns:1fr 1fr;align-items:center;gap:44px}
+.hp img{aspect-ratio:1/1}
+.ht h1{font-size:48px}
+.kv{grid-template-columns:repeat(4,1fr)}
+.sec{padding:46px 0 10px}
+.sh h2{font-size:26px}
+.grid{grid-template-columns:repeat(4,1fr);gap:14px}
+.fab{grid-template-columns:repeat(3,1fr);gap:26px}
+.cmp{min-width:0;font-size:14px}
+.cb h3{font-size:14px}
+}

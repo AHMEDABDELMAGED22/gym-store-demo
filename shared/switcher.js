@@ -1,5 +1,5 @@
-(function(){const p=location.pathname;let base=p.replace(/(rhythm|forge|pulse)\/(index\.html)?$/,"");base=base.replace(/[^\/]*$/,"");
-const L=[["rhythm/","ريتم","/rhythm/"],["forge/","فورج","/forge/"],["pulse/","نبض","/pulse/"],["references.html","مراجع","references"],["admin.html","لوحة المالك","admin"]];
+(function(){const p=location.pathname;let base=p.replace(/(rhythm|forge|pulse|spec|drop)\/(index\.html)?$/,"");base=base.replace(/[^\/]*$/,"");
+const L=[["rhythm/","ريتم","/rhythm/"],["forge/","فورج","/forge/"],["pulse/","نبض","/pulse/"],["spec/","سبيك","/spec/"],["drop/","دروب","/drop/"],["references.html","مراجع","references"],["admin.html","لوحة المالك","admin"]];
 const b=document.createElement("div");b.id="sw";
 b.innerHTML=`<a href="${base}" class="sw0">الأشكال</a>`+L.map(([u,n,k])=>`<a href="${base+u}" class="${p.includes(k)?"on":""}">${n}</a>`).join("");
 document.body.prepend(b);
