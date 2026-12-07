@@ -1,0 +1,51 @@
+const I18={ar:{},en:{demo:"Design demo. Name and products are placeholders",ann:"Free shipping over EGP 2,500 · Cash on delivery available",n1:"Shop",n2:"Categories",n3:"Why us",n4:"Owner dashboard",tag:"Winter Collection 2026",h1a:"Move.",h1b:"Get strong.",h1c:"Get seen.",hp:"Breathable fabric and a fit that stays put. From warm-up to the last rep.",shop:"Shop now",cat:"Categories",s1:"Customer rating",s2:"Cairo delivery",s3:"Free returns",fl1:"Dry-Fit fabric",c1:"T-Shirts",c1s:"Light and quick-dry",c2:"Shorts",c2s:"Full freedom to move",c3:"Hoodies",c3s:"For warm-up and out",c4:"Leggings",c4s:"Compression and hold",sh:"Best sellers",shs:"Tap a product to see sizes",pr1:"First order? 10% off",pr2:"Use code KINETIC10 at checkout.",w1:"Breathable fabric",w1s:"Dries fast, stays light",w2:"Delivery nationwide",w2s:"Track your order on WhatsApp",w3:"Easy returns",w3s:"14 days, no questions",w4:"Flexible payment",w4s:"Card, wallet, or cash on delivery",fo:"A demo store to show the idea.",fh1:"Shop",fh2:"Help",fh3:"Follow us",fa1:"Shipping",fa2:"Returns",fa3:"Size guide",b1:"Home",b2:"Shop",b3:"Cart",b4:"Owner",cart:"Your cart",all:"All",tees:"T-Shirts",shorts:"Shorts",hoodies:"Hoodies",leggings:"Leggings",add:"Add to cart",size:"Choose size",added:"Added to cart",empty:"Your cart is empty",sub:"Subtotal",ship:"Shipping",free:"Free",total:"Total",chk:"Checkout",name:"Full name",phone:"Phone",city:"City",addr:"Address",pay:"Payment method",card:"Card (Paymob)",wal:"Mobile wallet (Vodafone Cash)",cod:"Cash on delivery",place:"Place order",ok:"Order placed! Check the owner dashboard",new:"New",sale:"Sale",pick:"Pick a size first",cur:"EGP",d:"Deluxe fabric, tailored fit, machine washable."}}
+const EG="ج.م";const L=()=>document.documentElement.lang;
+const t=k=>(L()==="en"?(I18.en[k]||k):null);
+const AR={all:"الكل",tees:"تيشيرتات",shorts:"شورتات",hoodies:"هوديز",leggings:"ليجنز",add:"أضف للسلة",size:"اختار المقاس",added:"اتضاف للسلة",empty:"السلة فاضية",sub:"المجموع",ship:"الشحن",free:"مجاني",total:"الإجمالي",chk:"إتمام الطلب",name:"الاسم بالكامل",phone:"رقم الموبايل",city:"المحافظة",addr:"العنوان",pay:"طريقة الدفع",card:"كارت (Paymob)",wal:"محفظة (فودافون كاش)",cod:"الدفع عند الاستلام",place:"تأكيد الطلب",ok:"الطلب اتسجل! شوف لوحة المالك",new:"جديد",sale:"خصم",pick:"اختار المقاس الأول",cur:"ج.م",d:"خامة ممتازة، قصة مظبوطة، تتغسل في الغسالة."};
+const T=k=>L()==="en"?I18.en[k]:AR[k];
+const SVG={
+tees:c=>`<svg viewBox="0 0 120 120"><path d="M38 18l-24 14 8 22 12-5v58h52V49l12 5 8-22-24-14c-3 8-12 12-22 12s-19-4-22-12z" fill="${c}"/><path d="M38 18c3 8 12 12 22 12s19-4 22-12" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="3"/><path d="M72 46l8 0M72 54h8" stroke="rgba(255,255,255,.35)" stroke-width="2"/></svg>`,
+shorts:c=>`<svg viewBox="0 0 120 120"><path d="M28 28h64l6 62H66l-6-30-6 30H22z" fill="${c}"/><rect x="28" y="28" width="64" height="9" fill="rgba(0,0,0,.25)"/><path d="M92 40l6 50" stroke="rgba(255,255,255,.3)" stroke-width="2"/></svg>`,
+hoodies:c=>`<svg viewBox="0 0 120 120"><path d="M40 16l-26 14-6 52 16 4 4-28v46h56V58l4 28 16-4-6-52-26-14c-2 10-10 14-20 14s-18-4-20-14z" fill="${c}"/><path d="M44 18c2 12 10 18 16 18s14-6 16-18" fill="rgba(0,0,0,.35)"/><path d="M50 40v14M70 40v14" stroke="rgba(255,255,255,.5)" stroke-width="2.5" stroke-linecap="round"/><path d="M42 80h36l-3 14H45z" fill="rgba(0,0,0,.2)"/></svg>`,
+leggings:c=>`<svg viewBox="0 0 120 120"><path d="M34 12h52l6 40-12 58H64l-4-52-4 52H40L28 52z" fill="${c}"/><rect x="34" y="12" width="52" height="8" fill="rgba(0,0,0,.28)"/><path d="M44 30l-6 70M76 30l6 70" stroke="rgba(255,255,255,.18)" stroke-width="2"/></svg>`};
+const P=[
+{id:1,c:"tees",n:["تيشيرت Dry-Fit أساسي","Essential Dry-Fit Tee"],p:450,col:["#c6ff3d","#222","#e8e8e8"],bg:"#1b2410",tag:"new"},
+{id:2,c:"hoodies",n:["هودي أوفر سايز","Oversized Training Hoodie"],p:1250,o:1650,col:["#3a3f48","#c6ff3d","#6b1d1d"],bg:"#1d1d22",tag:"sale"},
+{id:3,c:"shorts",n:["شورت تمرين ٧ إنش","7\" Training Shorts"],p:520,col:["#1e90ff","#111","#c6ff3d"],bg:"#0f2230",tag:""},
+{id:4,c:"leggings",n:["ليجنز سيملس عالي الخصر","High-Waist Seamless Leggings"],p:780,col:["#b05cff","#111","#ff7ab8"],bg:"#241333",tag:"new"},
+{id:5,c:"tees",n:["تيشيرت بدون أكمام","Stringer Tank"],p:380,col:["#ff7a30","#111","#fff"],bg:"#2a1708",tag:""},
+{id:6,c:"hoodies",n:["جاكيت زيب خفيف","Light Zip Jacket"],p:1100,col:["#111","#2f6f4f","#c6ff3d"],bg:"#112219",tag:""},
+{id:7,c:"shorts",n:["شورت ضغط ٢ في ١","2-in-1 Compression Shorts"],p:600,o:720,col:["#111","#444","#c6ff3d"],bg:"#1a1a1a",tag:"sale"},
+{id:8,c:"leggings",n:["ليجنز مكتوم الألوان","Matte Scrunch Leggings"],p:720,col:["#2f6f4f","#111","#8b5a2b"],bg:"#122219",tag:""}];
+const nm=p=>p.n[L()==="en"?1:0];
+let cart=JSON.parse(localStorage.kc||"[]"),flt="all",pm=null,sz=null;
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString(L()==="en"?"en-US":"ar-EG")+" "+T("cur");
+function save(){localStorage.kc=JSON.stringify(cart);$("#cnt").textContent=cart.reduce((a,b)=>a+b.q,0)}
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1600)}
+function i18n(){document.querySelectorAll("[data-i18n]").forEach(e=>{if(!e.dataset.ar)e.dataset.ar=e.textContent;e.textContent=L()==="en"?(I18.en[e.dataset.i18n]||e.dataset.ar):e.dataset.ar})}
+function filters(){$("#filters").innerHTML=["all","tees","shorts","hoodies","leggings"].map(k=>`<button class="chip ${flt===k?"on":""}" data-k="${k}">${T(k)}</button>`).join("")}
+function grid(){$("#grid").innerHTML=P.filter(p=>flt==="all"||p.c===flt).map(p=>`<div class="p"><div class="pi" style="background:${p.bg}" data-o="${p.id}">${p.tag?`<span class="tg ${p.tag==="sale"?"s":""}">${T(p.tag)}</span>`:""}${SVG[p.c](p.col[0])}</div><div class="pb"><div class="pc">${T(p.c)}</div><div class="pn">${nm(p)}</div><div class="pr"><b>${fmt(p.p)}</b>${p.o?`<s>${fmt(p.o)}</s>`:""}</div><div class="dots">${p.col.map(c=>`<span class="dot" style="background:${c}"></span>`).join("")}</div><button class="add" data-o="${p.id}">${T("add")}</button></div></div>`).join("")}
+function openP(id){pm=P.find(p=>p.id===id);sz=null;const m=$("#pm");m.innerHTML=`<div class="big" style="background:${pm.bg}">${SVG[pm.c](pm.col[0])}</div><h2>${nm(pm)}</h2><div class="pr"><b style="font-size:22px">${fmt(pm.p)}</b>${pm.o?`<s>${fmt(pm.o)}</s>`:""}</div><p class="sub" style="margin-top:8px">${T("d")}</p><b>${T("size")}</b><div class="sizes">${["S","M","L","XL","XXL"].map(s=>`<button class="sz" data-s="${s}">${s}</button>`).join("")}</div><button class="btn" style="width:100%" id="pmAdd">${T("add")}</button>`;m.classList.add("on");$("#ov").classList.add("on")}
+function closeAll(){["#pm","#drawer"].forEach(s=>$(s).classList.remove("on"));$("#ov").classList.remove("on")}
+function renderCart(){const b=$("#cartBody"),f=$("#cartFoot");if(!cart.length){b.innerHTML=`<div class="empty">🛒<br>${T("empty")}</div>`;f.innerHTML="";return}
+let s=0;b.innerHTML=cart.map((c,i)=>{const p=P.find(x=>x.id===c.id);s+=p.p*c.q;return `<div class="ci"><div class="th" style="background:${p.bg}">${SVG[p.c](p.col[0])}</div><div class="in"><b>${nm(p)}</b>${c.s} · ${fmt(p.p)}<div class="qty"><button data-m="${i}">−</button>${c.q}<button data-pl="${i}">+</button></div></div></div>`}).join("");
+const sh=s>=2500?0:100;f.innerHTML=`<div class="tot" style="font-weight:500;font-size:14px"><span>${T("sub")}</span><span>${fmt(s)}</span></div><div class="tot" style="font-weight:500;font-size:14px"><span>${T("ship")}</span><span>${sh?fmt(sh):T("free")}</span></div><div class="tot"><span>${T("total")}</span><span>${fmt(s+sh)}</span></div><button class="btn" style="width:100%" id="go">${T("chk")}</button>`;f._t=s+sh}
+function checkout(){const m=$("#pm");closeAll();m.innerHTML=`<h2>${T("chk")}</h2><p class="sub">${fmt($("#cartFoot")._t||0)}</p><label class="field">${T("name")}<input id="fn" autocomplete="name"></label><label class="field">${T("phone")}<input id="fp" type="tel" inputmode="tel"></label><label class="field">${T("city")}<select id="fc"><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>المنيا</option><option>أسيوط</option><option>الدقهلية</option></select></label><label class="field">${T("addr")}<input id="fa"></label><b>${T("pay")}</b><div class="pay" id="pay"><div class="po on" data-pm="card">💳 ${T("card")}</div><div class="po" data-pm="wallet">📱 ${T("wal")}</div><div class="po" data-pm="cod">💵 ${T("cod")}</div></div><button class="btn" style="width:100%" id="place">${T("place")}</button>`;m.classList.add("on");$("#ov").classList.add("on")}
+document.addEventListener("click",e=>{const g=s=>e.target.closest(s);let x;
+if(x=g("[data-k]")){flt=x.dataset.k;filters();grid()}
+else if(x=g("[data-f]")){flt=x.dataset.f;filters();grid()}
+else if(x=g(".add")){openP(+x.dataset.o)}
+else if(x=g(".pi")){openP(+x.dataset.o)}
+else if(x=g(".sz")){sz=x.dataset.s;document.querySelectorAll(".sz").forEach(b=>b.classList.toggle("on",b===x))}
+else if(g("#pmAdd")){if(!sz)return toast(T("pick"));const f=cart.find(c=>c.id===pm.id&&c.s===sz);f?f.q++:cart.push({id:pm.id,s:sz,q:1});save();closeAll();toast(T("added"))}
+else if(g("#cartBtn")||g("#cartBtn2")){renderCart();$("#drawer").classList.add("on");$("#ov").classList.add("on")}
+else if(g("#close")||g("#ov")){closeAll()}
+else if(x=g("[data-m]")){const i=+x.dataset.m;if(--cart[i].q<=0)cart.splice(i,1);save();renderCart()}
+else if(x=g("[data-pl]")){cart[+x.dataset.pl].q++;save();renderCart()}
+else if(g("#go")){checkout()}
+else if(x=g("[data-pm]")){document.querySelectorAll(".po").forEach(b=>b.classList.toggle("on",b===x))}
+else if(g("#place")){const s=cart.reduce((a,c)=>a+P.find(p=>p.id===c.id).p*c.q,0);const o=JSON.parse(localStorage.ko||"[]");const pay=document.querySelector(".po.on").dataset.pm;o.unshift({id:1040+o.length+1,n:$("#fn").value||"عميل تجريبي",c:$("#fc").value,t:s+(s>=2500?0:100),pay,st:"new",at:Date.now(),items:cart.map(c=>nm(P.find(p=>p.id===c.id))+" "+c.s+" ×"+c.q)});localStorage.ko=JSON.stringify(o);cart=[];save();closeAll();toast(T("ok"))}
+else if(g("#lang")){const en=L()!=="en";document.documentElement.lang=en?"en":"ar";document.documentElement.dir=en?"ltr":"rtl";$("#lang").textContent=en?"ع":"EN";i18n();filters();grid();save()}
+});
+$("#heroSvg").innerHTML=SVG.hoodies("#c6ff3d");
+save();i18n();filters();grid();
